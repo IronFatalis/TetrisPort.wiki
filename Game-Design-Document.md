@@ -46,6 +46,6 @@ Down Arrow Key - Increase Drop Speed
 Space - Rotate Piece
 Enter Key - Confirm Selection
 
-# Flow Chart
+# Flow Chart:
 
 ![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/StatechartDiagram1.png "Tetris Flow Chart")
