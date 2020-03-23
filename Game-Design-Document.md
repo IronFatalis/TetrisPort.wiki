@@ -49,7 +49,7 @@ Enter Key - Confirm Selection
 
 # Flow Chart:
 
-![alt text](Images/StateChartDiagram1.png "AI State Machine")
+![alt text](Images/StatechartDiagram1.png "State Chart Diagram")
 
 
 # AI State Machine:
@@ -59,5 +59,5 @@ Enter Key - Confirm Selection
 
 # TDD:
 
-![alt text](Images/TDD1.png "AI State Machine")
+![alt text](Images/TDD1.png "TDD")
 
