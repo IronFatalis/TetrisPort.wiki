@@ -2,7 +2,7 @@
 V 0.1.0
 
 #### By: Ryan Earle
-#### Original Code By: Ryan Earle, Jarrett Hummel & Norman Galang
+#### Original SDL Code By: Ryan Earle, Jarrett Hummel & Norman Galang
 
 # GAME OVERVIEW:
 
@@ -19,21 +19,29 @@ The player assumes control of a play field where a random sequence of "Tetromins
 Shapes are capable of single, double triple and quadruple (Tetris) clears, where one shape will contribute to more than one line when it enters the fixed state. This will remove all the lines and cause the remaining blocks above to move down by the corresponding number of units. 
 
 
-## PLAYER END GOALS: 
+### PLAYER END GOALS: 
 
 The main goal of Tetris is to get the highest score by clearing as many lines as possible before the blocks reach the top of the play screen. 
 
 
-## INTUITIVE DIFFICULTY:
+### INTUITIVE DIFFICULTY:
 
-Speed and timing are factors in this game. As the game progresses blocks will fall at a greater speed. Skill is required to rotate and place on time before it reaches the bottom line. 
+Speed and timing are factors in this game. As the game progresses blocks will fall at a greater speed until eventually the player is overwhelmed and the blocks hit the ceiling. Skill is required to rotate and place on time before it reaches the bottom line. 
  
 
 # GAME PLAY MECHANICS:
  
-Block - A single square unit in the play field. Each block has a coordinate and a color assigned to it. 
-Shape - The de-facto configurations which the blocks appear in. The active block is controlled by the player and may be moved horizontally and rotated. The following configurations will appear: 
+In Tetris the player will be given a randomly generated "Tetromino" out of the seven predetermined shapes; I, L, J, S, Z, O, and T. Each "Tetromino" is made up of four individual blocks. The player can move or rotate these blocks to attempt to create full horizontal lines to score points. 
+
+
+# AI:
+
+In "Type B" instead of a player controlling the "Tetromino", an AI will control it in their place. The AI will search for the lowest open, accessible block and move the current piece towards it, rotating or dropping it into place.
 
 
 # Keyboard Interface:
 
+Left/Right Arrow Keys - Move Piece Left/Right
+Down Arrow Key - Increase Drop Speed
+Space - Rotate Piece
+Enter Key - Confirm Selection
