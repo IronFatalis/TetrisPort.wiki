@@ -49,14 +49,15 @@ Enter Key - Confirm Selection
 
 # Flow Chart:
 
-![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/StatechartDiagram1.png "Tetris Flow Chart")
+![alt text](Images/StateChartDiagram1.png "AI State Machine")
 
 
 # AI State Machine:
 
-![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/StateMachine1.png "AI State Machine")
+![alt text](Images/StateMachine1.png "AI State Machine")
 
 
 # TDD:
 
-![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/TDD1.png "AI State Machine")
+![alt text](Images/TDD1.png "AI State Machine")
+
