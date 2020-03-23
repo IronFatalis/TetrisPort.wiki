@@ -45,3 +45,7 @@ Left/Right Arrow Keys - Move Piece Left/Right
 Down Arrow Key - Increase Drop Speed
 Space - Rotate Piece
 Enter Key - Confirm Selection
+
+# Flow Chart
+
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
