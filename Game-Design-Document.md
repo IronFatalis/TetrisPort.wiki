@@ -46,6 +46,17 @@ Down Arrow Key - Increase Drop Speed
 Space - Rotate Piece
 Enter Key - Confirm Selection
 
+
 # Flow Chart:
 
 ![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/StatechartDiagram1.png "Tetris Flow Chart")
+
+
+# AI State Machine:
+
+![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/StateMachine1.png "AI State Machine")
+
+
+# TDD:
+
+![alt text](https://github.com/IronFatalis/TetrisPort/blob/master/Tetris/Documents/TDD1.png "AI State Machine")
