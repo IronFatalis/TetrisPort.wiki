@@ -1,9 +1,3 @@
-# Tetris - NES port from SDL to Unity
-V 0.1.0
-
-#### By: Ryan Earle
-#### Original SDL Code By: Ryan Earle, Jarrett Hummel & Norman Galang
-
 # GAME OVERVIEW:
 
 Tetris is a puzzle game where players compete for a high score, controlling falling blocks and trying to form horizontal lines, which are then cleared. Every ten lines cleared will increase the drop speed of the blocks. It is primarily composed of a field of play in which pieces of different geometric forms, called "Tetrominos", descend from the top of the field. The player has their own play area on screen which they will control directly. A player loses if the fallen stack of blocks reaches the upper border of the play area.   
@@ -52,12 +46,4 @@ Enter Key - Confirm Selection
 ![alt text](Images/StatechartDiagram1.png "State Chart Diagram")
 
 
-# AI State Machine:
-
-![alt text](Images/StateMachine1.png "AI State Machine")
-
-
-# TDD:
-
-![alt text](Images/TDD1.png "TDD")
 
