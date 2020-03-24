@@ -28,6 +28,18 @@ Speed and timing are factors in this game. As the game progresses blocks will fa
 In Tetris the player will be given a randomly generated "Tetromino" out of the seven predetermined shapes; I, L, J, S, Z, O, and T. Each "Tetromino" is made up of four individual blocks. The player can move or rotate these blocks to attempt to create full horizontal lines to score points. 
 
 
+# Player:
+
+The player will recieve one of the seven tetrominos, chosen at random, to control. 
+
+The player can move the piece left or right across the game grid while it slowly moves downwards on a timer. The player can also speed up this downwards movement by holding the down arrow key.
+
+Once the current block has either reached the bottom of the game grid or "landed" ontop of another already place block, the current block will lock into place and the player will be given another random piece and again start at the top of the game grid.
+
+The goal of the player is to score points by filling full rows with blocks. If an entire row is filled the blocks will disapear and all blocks above it will move down acordingly. The more rows the player can clear with a single piece, the more points they will earn.
+
+This cycle will continue until the current piece is locked in above the game grid, causing the player to end thier run and go to the high score screen.
+
 # AI:
 
 In "Type B" instead of a player controlling the "Tetromino", an AI will control it in their place. The AI will search for the lowest open, accessible block and move the current piece towards it, rotating or dropping it into place.
