@@ -36,7 +36,4 @@ This final state will check to see if the AI has lost the game by checking to se
 
 ![alt text](Images/StateMachine1.png "AI State Machine")
 
-# TDD:
-
-![alt text](Images/TDD1.png "TDD")
 
